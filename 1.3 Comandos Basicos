@@ -1,0 +1,50 @@
+
+===========================
+1.3 Comandos utilizados 
+===========================
+
+1. pwd        # Muestra en qué carpeta estoy ahora
+2. cd         # Sirve para moverme entre carpetas
+3. ls         # Enseña los archivos y carpetas
+4. ls -l      # Lista con más detalles (permisos, tamaño, fecha)
+5. ls -a      # Lista también los archivos ocultos
+6. touch      # Crea un archivo vacío nuevo
+7. echo       # Escribe un texto o lo manda a un archivo
+8. cat        # Muestra lo que hay dentro de un archivo
+9. tac        # Igual que cat pero empieza desde el final
+10. head      # Muestra solo las primeras líneas de un archivo
+11. tail      # Muestra solo las últimas líneas de un archivo
+12. mkdir     # Crea una carpeta nueva
+13. rmdir     # Borra una carpeta vacía
+14. cp        # Copia archivos o carpetas
+15. mv        # Mueve o cambia de nombre archivos o carpetas
+16. rm        # Borra archivos
+17. rm -r     # Borra carpetas con todo lo que tengan
+18. find      # Busca archivos o carpetas en el sistema
+19. locate    # Busca archivos de manera rápida (con base de datos)
+20. history   # Muestra los últimos comandos que usé
+21. clear     # Limpia la pantalla de la terminal
+22. man       # Abre el manual de ayuda de un comando
+23. which     # Dice dónde está guardado un comando
+24. grep      # Busca palabras dentro de archivos
+25. sudo      # Permite ejecutar algo como administrador
+26. passwd    # Cambia la contraseña de un usuario
+27. chmod     # Cambia permisos de un archivo o carpeta
+28. chown     # Cambia el dueño de un archivo o carpeta
+29. ps        # Muestra los procesos que están corriendo
+30. top       # Enseña los procesos en vivo y en tiempo real
+31. kill      # Termina un proceso por su número (PID)
+32. uname -a  # Muestra información del sistema y kernel
+33. lsb_release -a  # Muestra información de la distribución Linux
+34. date      # Muestra la fecha y la hora actuales
+35. cal       # Muestra un calendario en la terminal
+36. tar       # Comprime o descomprime archivos .tar
+37. zip       # Comprime archivos en formato zip
+38. unzip     # Descomprime archivos zip
+39. ping      # Comprueba si hay conexión con otra máquina
+40. ip a      # Muestra las tarjetas de red y sus direcciones
+41. wget      # Descarga un archivo desde internet
+42. ssh       # Conectarse a otra computadora por remoto
+43. exit      # Cierra la terminal o sesión actual
+44. reboot    # Reinicia la computadora
+45. shutdown -h now  # Apaga la computadora de inmediato
